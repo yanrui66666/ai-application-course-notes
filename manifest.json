@@ -1,0 +1,10 @@
+{
+  "name": "知序 · 人工智能应用课程笔记",
+  "short_name": "知序",
+  "description": "记录人工智能应用课程知识、管理文档并提炼重点。",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f2ec",
+  "theme_color": "#f4f2ec",
+  "icons": []
+}
