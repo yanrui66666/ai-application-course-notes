@@ -9,13 +9,14 @@
 - 导出 Markdown 笔记与完整 JSON 备份
 - 桌面端与移动端响应式布局
 
-## 公网地址
+## 公开访问
 
-已部署到 BrewPage：
+- GitHub Pages：https://yanrui66666.github.io/ai-application-course-notes/
+- GitHub 仓库：https://github.com/yanrui66666/ai-application-course-notes
+
+旧版 BrewPage 临时预览：
 
 https://zxjl9ogr3n.brewpage.app/
-
-这是无需账号的临时静态托管，当前有效期至 **2027-01-10**。如需长期稳定域名，可将本目录重新部署到 Netlify、Vercel、Cloudflare Pages 或自己的服务器。
 
 ## 本地启动
 
